@@ -1,0 +1,18 @@
+{
+  "suite_version": "v1-expanded",
+  "description": "Frozen evaluation suite manifest for reproducible comparisons.",
+  "files": {
+    "instruction_following.jsonl": {
+      "sha256": "35e7ba1e14f132bf6ed9b24570a0e5999fa48b9f06302f7376e9883fd412c808",
+      "count": 100
+    },
+    "adversarial.jsonl": {
+      "sha256": "b2da703d88cdd96feba174901a9c725d929239a80ce08762550711e05f2fb72f",
+      "count": 50
+    },
+    "consistency.jsonl": {
+      "sha256": "9eee351d6db4bfb48445b1e5a8cef923e5884199922cbf4a89820a26a9011ffb",
+      "count": 150
+    }
+  }
+}
